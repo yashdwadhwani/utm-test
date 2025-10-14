@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/utm-test/static/css/main.10bacece.css",
+    "main.js": "/utm-test/static/js/main.edf4f2fc.js",
+    "index.html": "/utm-test/index.html",
+    "main.10bacece.css.map": "/utm-test/static/css/main.10bacece.css.map",
+    "main.edf4f2fc.js.map": "/utm-test/static/js/main.edf4f2fc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.10bacece.css",
+    "static/js/main.edf4f2fc.js"
+  ]
+}
